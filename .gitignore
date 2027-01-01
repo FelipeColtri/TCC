@@ -1,0 +1,35 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Caches e artefatos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Pesos treinados (hospedados em GitHub Releases v1.0.0)
+models/*.keras
+models/*.h5
+models/*.tmp*
+models/*.part
+!models/.gitkeep
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs e arquivos temporários / SO
+*.log
+.DS_Store
+Thumbs.db
+*~
